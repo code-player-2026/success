@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>灭鸡的霸巴</title>
+</head>
+<body>
+    <!-- 左上角签到按钮 -->
+    <div style="position:absolute; top:20px; left:20px;">
+        <button id="signBtn" style="background:#ffb800; color:#fff; padding:8px 16px; border:none; border-radius:4px; font-size:16px; font-weight:bold;">签到领金币</button>
+        <div id="signList" style="display:none; border:1px solid #ccc; background:#fff; margin-top:4px;">
+            <div style="padding:6px 12px;">领你m呢</div>
+        </div>
+    </div>
+
+    <!-- 右上角举报按钮 -->
+    <div style="position:absolute; top:20px; right:20px;">
+        <button id="reportBtn" style="background:#ff4444; color:#fff; padding:8px 16px; border:none; border-radius:4px; font-size:16px; font-weight:bold;">举报</button>
+        <div id="reportList" style="display:none; border:1px solid #ccc; background:#fff; margin-top:4px;">
+            <div style="padding:6px 12px;">内容猎奇</div>
+            <div style="padding:6px 12px;">不感兴趣</div>
+            <div style="padding:6px 12px;">七星娱乐</div>
+            <div style="padding:6px 12px;">太清淡了不如玩北极飞</div>
+        </div>
+    </div>
+
+    <!-- 图片+文字 居中区域 -->
+    <div style="text-align:center; margin-top:70px;">
+        <img src="微信图片_20261229224312_28_129.jpg"" alt="灭霸图片" style="width:450px; display:block; margin:0 auto;">
+        <h2>仅需回答10道题，你就能测出你的渣皮指数。据说<strong>99%的人吃过积极</strong></h2>
+    </div>
+
+    <!-- 下方两个对称按钮 -->
+    <div style="display:flex; justify-content:center; gap:30px; margin-top:50px;">
+        <button style="width:160px; height:48px; background:#4285f4; color:white; border:none; font-size:16px; font-weight:bold;">开始测试</button>
+        <button style="width:160px; height:48px; background:#4285f4; color:white; border:none; font-size:16px; font-weight:bold;">开始鹿官</button>
+    </div>
+
+    <script>
+        // 签到弹窗
+        const signBtn = document.getElementById('signBtn');
+        const signList = document.getElementById('signList');
+        signBtn.onclick = () => {
+            signList.style.display = signList.style.display === 'block' ? 'none' : 'block';
+        }
+        // 举报弹窗
+        const reportBtn = document.getElementById('reportBtn');
+        const reportList = document.getElementById('reportList');
+        reportBtn.onclick = () => {
+            reportList.style.display = reportList.style.display === 'block' ? 'none' : 'block';
+        }
+    </script>
+</body>
+</html>
